@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  body {
+    @apply bg-navy text-white font-sans;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+  
+  .glass-dark {
+    @apply bg-black/20 backdrop-blur-md border border-white/10;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary to-cyan text-white px-6 py-3 rounded-2xl font-medium transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/25;
+  }
+  
+  .btn-secondary {
+    @apply glass text-white px-6 py-3 rounded-2xl font-medium transition-all duration-300 hover:scale-105 hover:bg-white/20;
+  }
+  
+  .card {
+    @apply glass rounded-2xl p-6 transition-all duration-300 hover:scale-105 hover:bg-white/15;
+  }
+  
+  .glow {
+    @apply shadow-lg shadow-primary/25;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-cyan bg-clip-text text-transparent;
+  }
+}
